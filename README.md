@@ -1,4 +1,4 @@
-# NaviClip 🤖
+# Navigation Clip 
 
 **Map-free indoor navigation using CLIP vision-language grounding and RGB-D perception.**
 
